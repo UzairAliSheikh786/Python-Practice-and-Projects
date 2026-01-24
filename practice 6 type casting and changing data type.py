@@ -1,0 +1,20 @@
+a="uzair"
+print(type(a))
+b=34
+y=type(b)
+print(y)
+z=float(235.666)
+z1=int(z)
+print(z1)
+# error
+# j=str("uzair")
+# z1=int(j)
+# print(z1)
+j=str("0988754.3838869467")
+z122=int(float(j))
+z1222=float(j)
+print(z122)
+print(z1222)
+print(type(z122))
+print(type(z1222))
+print(type(j))

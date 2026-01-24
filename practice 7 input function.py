@@ -1,0 +1,31 @@
+a=input("ENTER YOUR NAME:")
+print(a)
+b=input("ENTER YOUR SEMESTER ")
+print("your semester is",b)
+c=input("enter a number")
+print(c)
+d=input("enter a number")
+print(d)
+print("its sum will be",c+d)#string output concadinate the numbers matlab ky dono numbers jor dy ga
+c=int(input("enter a number1 "))
+print(c)
+d=int(input("enter a number2 "))
+print(d)
+print("its sum will be",c+d)#integer output
+c=int(input("enter a number3 "))
+print(c)
+d=float(input("enter a number4 "))
+print(d)
+print(type(c%d))
+print("its sum will be",c+d)#float output ik bhi input float ho tiu output float hosi
+c=int(input("enter a number1 "))
+print(c)
+d=int(input("enter a number2 "))
+print(d)
+print("its remainder will be",c%d)#integer output
+c=int(input("enter a number3 "))
+print(c)
+d=float(input("enter a number4 "))
+print(d)
+print(type(c%d))
+print("its remainnder will be",c%d)#float output ik bhi input float ho tiu output float hosi

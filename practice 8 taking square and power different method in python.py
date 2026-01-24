@@ -1,0 +1,6 @@
+a=int(input("ENTER A NUMBER: "))
+print("SQUARE IS",a**2)
+a=int(input("ENTER A NUMBER: "))
+print("cube IS",a**3)
+b=int(input("ENTER A NUMBER: "))
+print("SQUARE IS",b*b)
