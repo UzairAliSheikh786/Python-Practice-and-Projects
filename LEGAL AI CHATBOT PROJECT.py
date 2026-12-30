@@ -54,9 +54,12 @@ index.add(embs)
 def retrieve(query, k=TOP_K):
     q_emb = embedder.encode([query], convert_to_numpy=True)
     faiss.normalize_L2(q_emb)
-    D,I = index.search(q_emb, k)
+    safe_k = max(1, min(int(k), len(texts)))
+    distances, indices = index.search(q_emb, safe_k)
     results = []
-    for score, idx in zip(D[0], I[0]):
+    for score, idx in zip(distances[0], indices[0]):
+        if idx < 0 or idx >= len(texts):
+            continue
         results.append({"score": float(score), "text": texts[idx], "source": documents[idx]["source"]})
     return results
 
