@@ -1,8 +1,11 @@
 import pywhatkit as kit
 
-# Send message instantly
-kit.sendwhatmsg_instantly("+923438900833", "Hello from Python!")
+# Replace this placeholder with a number you own or have explicit permission to message.
+# Keep real phone numbers and personal data out of public repositories.
+recipient = "YOUR_PHONE_NUMBER"
 
-# Or schedule a message (hour, minute in 24-hr format)
-kit.sendwhatmsg("+923335165942", "Hi, this is a test!", 22, 18)
+# Send message instantly (uncomment only after setting an authorized recipient).
+# kit.sendwhatmsg_instantly(recipient, "Hello from Python!")
 
+# Or schedule a message (24-hour time).
+# kit.sendwhatmsg(recipient, "Hi, this is a test!", 22, 18)
