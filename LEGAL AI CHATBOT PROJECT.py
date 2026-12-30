@@ -6,7 +6,7 @@ from sentence_transformers import SentenceTransformer
 import faiss
 import numpy as np
 
-LAWS_DIR = r"C:\Users\n\OneDrive\MY PYTHON CODES\laws"
+LAWS_DIR = Path(__file__).resolve().parent / "laws"
 EMB_MODEL = "all-MiniLM-L6-v2"
 CHUNK_SIZE = 500
 CHUNK_OVERLAP = 100
