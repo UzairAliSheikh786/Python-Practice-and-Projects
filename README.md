@@ -36,6 +36,6 @@ This is an evolving learning repository. Some scripts are experiments and may re
 
 **Uzair Ali** · [GitHub](https://github.com/UzairAliSheikh786)
 
-## Search keywords
+## Search Keywords
 
-python, python3, python-projects, programming-fundamentals, automation, beginner-projects, legal-ai-chatbot, scripting, computer-science
+python, python3, python-programming, python-projects, python-exercises, programming-fundamentals, beginner-python, scripting, automation, problem-solving, variables, data-types, strings, lists, tuples, dictionaries, sets, conditional-statements, loops, functions, recursion, file-handling, python-games, mini-projects, legal-ai-chatbot, chatbot-project, artificial-intelligence, computer-science, learning-python, coding-practice
